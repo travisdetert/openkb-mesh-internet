@@ -27,7 +27,7 @@ v1 is done when all of these are true.
 - [x] BLE transport as an alternative to USB serial
 - [x] Local SQLite history store persists mesh state across sessions
 - [x] Explainer/learn panels for link budget, RSSI/SNR, coverage, antennas, LoRa, routing
-- [x] Packaged desktop builds (macOS DMG; Windows/Linux configured)
+- [x] Packaged desktop builds (macOS DMG; Linux .deb built 2026-12-24 on Ubuntu 26.04; Windows configured)
 - [ ] Cross-platform packaged builds verified on Windows and Linux (not just configured)
 - [x] Runs/builds from a fresh checkout (README documents `npm install` / `npm start`)
 - [x] Lint clean + build/compile/type-check passes (CI runs the same commands) —

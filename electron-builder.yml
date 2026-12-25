@@ -113,6 +113,8 @@ nsis:
 linux:
   icon: assets/icon.png
   category: Network
+  # A .deb needs a maintainer, and package.json has no author email to use.
+  maintainer: Travis Detert
   synopsis: Meshtastic console — USB / BLE, live mesh map, learn-by-doing
   target:
     - target: AppImage

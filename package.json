@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "description": "A learn-by-doing Meshtastic console: connect over USB, watch the mesh, understand power and range.",
   "author": "Travis Detert",
+  "homepage": "https://openkb.cloud",
   "main": "dist-electron/main.js",
   "scripts": {
     "dev": "vite",
